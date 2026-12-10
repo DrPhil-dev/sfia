@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -260,6 +259,64 @@ button.secondary{
   .committee{grid-template-columns: 1fr}
   .form-grid{grid-template-columns: 1fr}
   header{padding: 34px 0 20px}
+}
+
+/* ---- Interaction polish (design-engineering review, Dec 2026) ---- */
+:root{
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --focus: 0 0 0 3px #fff, 0 0 0 5px var(--accent);
+}
+html{scroll-behavior:auto}
+@media (prefers-reduced-motion: no-preference){
+  html{scroll-behavior:smooth}
+}
+/* Stop the sticky nav covering section headings after a nav click */
+section{scroll-margin-top:72px}
+
+a{text-underline-offset:3px}
+
+.nav a{
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.nav a:hover{background:transparent}
+@media (hover: hover) and (pointer: fine){
+  .nav a:hover{background: rgba(29,106,143,.08)}
+}
+.nav a:active{background: rgba(29,106,143,.14)}
+
+a:focus-visible, button:focus-visible{
+  outline:none;
+  box-shadow: var(--focus);
+  border-radius:10px;
+}
+
+button{
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 160ms var(--ease-out),
+    filter 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine){
+  button:hover{filter: brightness(1.12)}
+  button.secondary:hover{
+    filter:none;
+    background: var(--wash);
+    border-color: #c3d3de;
+  }
+}
+button:active{transform: scale(0.97)}
+
+input, textarea, select{
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+@media (max-width: 600px){
+  .nav-brand{display:none}
+  .nav-links{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; gap:4px; scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav a{white-space:nowrap}
 }
 </style>
 </head>
