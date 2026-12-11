@@ -1,1 +1,1 @@
-# SFIA-v2
+# SFIA
