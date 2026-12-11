@@ -1,520 +1,839 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Security Firearms Instructors Association | SFIA</title>
-<meta name="description" content="Security Firearms Instructors Association (SFIA) – representing the interests and standards of firearms and security instructors in NSW." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Firearms Instructors Association (SFIA), NSW</title>
+<meta name="description" content="Representing the interests and standards of firearms and security instructors in NSW for over ten years through training, advocacy and industry consultation.">
+<link rel="canonical" href="https://sfia.pages.dev/">
+<meta name="theme-color" content="#0e3a53">
+<meta property="og:title" content="Security Firearms Instructors Association (SFIA), NSW">
+<meta property="og:description" content="Representing the interests and standards of firearms and security instructors in NSW for over ten years.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sfia.pages.dev/">
+<meta property="og:image" content="https://sfia.pages.dev/SFIA_Logo.jpg">
+<meta property="og:site_name" content="Security Firearms Instructors Association">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Security Firearms Instructors Association (SFIA), NSW">
+<meta name="twitter:description" content="Representing the interests and standards of firearms and security instructors in NSW for over ten years.">
+<meta name="twitter:image" content="https://sfia.pages.dev/SFIA_Logo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e3a53'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Security Firearms Instructors Association",
+  "alternateName": "SFIA",
+  "url": "https://sfia.pages.dev/",
+  "logo": "https://sfia.pages.dev/SFIA_Logo.jpg",
+  "email": "info@sfia.org.au",
+  "areaServed": "NSW, Australia",
+  "description": "An independent association representing the interests and standards of firearms and security instructors in NSW for over ten years."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Security Firearms Instructors Association (SFIA)",
+  "url": "https://sfia.pages.dev/",
+  "inLanguage": "en-AU"
+}
+</script>
 <style>
 :root{
   --navy:#0e3a53;
-  --navy2:#083042;
+  --navy-2:#083042;
+  --accent:#1d6a8f;
   --ink:#13222b;
   --muted:#51636d;
   --wash:#f5f7f9;
-  --paper:#ffffff;
   --line:#dbe5ec;
-  --accent:#1d6a8f;
+  --paper:#ffffff;
+  --mist:#eef3f7;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --shadow-sm:0 1px 2px rgba(8,48,66,.06),0 1px 3px rgba(8,48,66,.08);
+  --shadow-md:0 18px 44px -22px rgba(8,48,66,.38);
+  --radius:14px;
+  --wrap:1120px;
+  --gutter:clamp(20px,5vw,40px);
+  --section-y:clamp(56px,8vw,96px);
 }
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family: ui-sans-serif, -apple-system, Segoe UI, Roboto, Arial, Helvetica, sans-serif;
-  line-height:1.65;
-  background: var(--wash);
-  color: var(--ink);
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.7;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:var(--navy)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.01em;color:var(--navy);margin:0 0 .5em}
+p{margin:0 0 1.1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:#cfe0ea;color:var(--navy-2)}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;left:16px;top:-120px;z-index:200;background:var(--navy);color:#fff;padding:12px 18px;border-radius:0 0 10px 10px;font-weight:700;text-decoration:none;transition:top .18s ease}
+.skip:focus{top:0;color:#fff}
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 6px 18px -14px rgba(8,48,66,.35)}
+.nav-inner{display:flex;align-items:center;gap:18px;min-height:68px}
+.nav-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);font-weight:800;letter-spacing:.01em;font-size:.95rem;white-space:nowrap;flex:none}
+.nav-brand:hover{color:var(--navy)}
+.nav-logo{width:auto;height:44px;}
+.nav-links{display:flex;align-items:center;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;scroll-behavior:smooth}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border-radius:8px;color:var(--ink);font-size:.93rem;font-weight:600;text-decoration:none;white-space:nowrap;position:relative;transition:color .15s ease,background .15s ease}
+.nav-links a:hover{background:var(--mist);color:var(--navy)}
+.nav-links a[aria-current="true"]{color:var(--navy)}
+.nav-links a[aria-current="true"]::after{content:"";position:absolute;left:13px;right:13px;bottom:6px;height:2px;background:var(--accent);border-radius:2px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fdfdfd 0%,#fdfdfd 55%,var(--mist) 100%);color:var(--ink);padding:clamp(40px,7vw,88px) 0 0;scroll-margin-top:84px}
+.hero::before{content:"";position:absolute;right:-12%;top:-30%;width:62%;height:160%;background:radial-gradient(closest-side,rgba(29,106,143,.10),transparent 72%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center;padding-bottom:clamp(40px,6vw,72px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--accent);margin:0 0 18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--accent);display:inline-block}
+.hero h1{color:var(--navy);font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.06;margin:0 0 20px;max-width:16ch}
+.hero-lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:54ch;margin:0 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-crest{display:flex;justify-content:center}
+.hero-crest img{width:100%;max-width:460px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 22px;border-radius:10px;font-family:var(--sans);font-size:.98rem;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2);color:#fff;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:#c6d5df}
+.btn-ghost:hover{background:var(--mist);color:var(--navy);border-color:var(--accent)}
+.btn svg{width:18px;height:18px;flex:none}
+.trust{position:relative;z-index:1;background:var(--navy);color:#dbe7ee}
+.trust ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.trust li{display:flex;gap:12px;align-items:flex-start;padding:22px clamp(14px,2vw,26px);font-size:.9rem;line-height:1.45;color:#dbe7ee;border-left:1px solid rgba(255,255,255,.14)}
+.trust li:first-child{border-left:0;padding-left:0}
+.trust svg{width:22px;height:22px;flex:none;color:#9fc0d2;margin-top:2px}
+.trust strong{display:block;color:#fff;font-weight:700;font-size:.92rem;margin-bottom:2px}
+main{display:block}
+.section{padding-block:var(--section-y);scroll-margin-top:84px}
+.section--wash{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:720px;margin-bottom:clamp(28px,4vw,44px)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--accent);margin:0 0 14px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--accent)}
+.section h2{font-size:clamp(1.65rem,3vw,2.3rem);margin-bottom:.35em}
+.section-head p{color:var(--muted);font-size:1.06rem;margin:0}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:start}
+.prose p{color:var(--ink)}
+.prose p:last-child{margin-bottom:0}
+.callout{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:clamp(20px,3vw,28px);box-shadow:var(--shadow-sm)}
+.callout h3{font-size:1.12rem;margin-bottom:.5em}
+.callout p{color:var(--muted);font-size:.98rem;margin:0}
+.callout .tag{display:inline-block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--accent);margin-bottom:10px}
+.fact-list{margin:22px 0 0;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:12px}
+.fact-list div{display:flex;justify-content:space-between;gap:16px;font-size:.9rem}
+.fact-list dt{color:var(--muted);font-weight:600}
+.fact-list dd{margin:0;color:var(--navy);font-weight:700;text-align:right}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,22px)}
+.feature{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px);box-shadow:var(--shadow-sm);transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.feature:hover{border-color:#c3d5e0;box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.feature .num{position:absolute;top:22px;right:24px;font-family:var(--serif);font-size:.9rem;color:#a9bcc8;font-weight:700}
+.feature .icon{width:46px;height:46px;border-radius:12px;background:var(--mist);color:var(--accent);display:grid;place-items:center;margin-bottom:18px}
+.feature .icon svg{width:24px;height:24px}
+.feature h3{font-size:1.12rem;margin-bottom:.4em;max-width:22ch}
+.feature p{color:var(--muted);font-size:.95rem;margin:0}
+.band{position:relative;overflow:hidden;background:var(--navy-2);color:#e6eef3;padding-block:var(--section-y);scroll-margin-top:84px}
+.band::before{content:"";position:absolute;inset:0;background:radial-gradient(760px 360px at 92% 0%,rgba(29,106,143,.34),transparent 62%);pointer-events:none}
+.band .wrap{position:relative;z-index:1}
+.band .kicker{color:#9fc0d2}
+.band .kicker::before{background:#9fc0d2}
+.band h2{color:#fff}
+.band .section-head p{color:#c9d9e3}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,36px);margin-top:8px}
+.timeline li{position:relative;padding-top:26px;border-top:1px solid rgba(255,255,255,.2)}
+.timeline li::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:#9fc0d2;box-shadow:0 0 0 4px rgba(159,192,210,.18)}
+.timeline .step{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#9fc0d2;margin-bottom:10px}
+.timeline h3{color:#fff;font-size:1.18rem;margin-bottom:.45em}
+.timeline p{color:#c9d9e3;font-size:.94rem;margin:0}
+.committee-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,18px)}
+.member{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 20px;box-shadow:var(--shadow-sm)}
+.member::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--accent);opacity:.85}
+.member .role{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--accent);margin-bottom:8px}
+.member .name{font-family:var(--serif);font-size:1.18rem;color:var(--navy);font-weight:600;line-height:1.25}
+.member .idx{position:absolute;right:16px;bottom:10px;font-family:var(--serif);font-size:1.5rem;color:#e3ebf0;font-weight:700}
+.committee-note{margin:24px 0 0;color:var(--muted);font-size:.92rem}
+.membership-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,56px);align-items:start}
+.status-pill{display:inline-flex;align-items:center;gap:8px;background:#e8f0f5;color:var(--navy);border:1px solid #cfe0ea;border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:800;letter-spacing:.04em;margin-bottom:18px}
+.status-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(29,106,143,.16)}
+.membership-copy p{color:var(--ink)}
+.membership-copy .kicker{display:flex}
+.note{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:22px;font-size:.92rem;color:var(--muted)}
+.note strong{color:var(--navy)}
+.note p{margin:0}
+.note p+p{margin-top:10px}
+.form-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3.4vw,34px);box-shadow:var(--shadow-md)}
+.form-card h3{font-size:1.3rem;margin-bottom:.25em}
+.form-intro{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.field .opt{font-weight:500;color:var(--muted);font-size:.8rem}
+.field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:1rem;color:var(--ink);background:#fff;border:1px solid #c6d5df;border-radius:9px;padding:11px 13px;min-height:46px;transition:border-color .15s ease,box-shadow .15s ease}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(29,106,143,.18)}
+.field input[aria-invalid="true"],.field select[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:#a3342f;box-shadow:0 0 0 3px rgba(163,52,47,.12)}
+.field .err{display:none;color:#8f2b26;font-size:.82rem;font-weight:600;margin-top:6px}
+.field .err.show{display:block}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.btn-solid{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn-solid:hover{background:var(--navy-2);color:#fff;transform:translateY(-1px)}
+.form-hint{font-size:.8rem;color:var(--muted);margin:0}
+.form-status{margin-top:14px;font-size:.9rem;font-weight:600;color:var(--navy);min-height:1.2em}
+.form-status.error{color:#8f2b26}
+.confirm{margin-top:22px;border:1px solid #bcd6c6;background:#f2f8f4;border-radius:12px;padding:20px}
+.confirm[hidden]{display:none}
+.confirm h4{font-family:var(--sans);font-size:1rem;color:#1f5138;margin:0 0 8px}
+.confirm p{font-size:.9rem;color:#2c4a3a;margin:0 0 12px}
+.confirm .addr{font-weight:700}
+.confirm .addr a{color:#1f5138}
+.confirm .copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:12px}
+.btn-copy{background:#fff;color:#1f5138;border:1px solid #9dc3ad;min-height:44px;padding:9px 16px;font-size:.88rem}
+.btn-copy:hover{background:#e7f2eb;color:#1f5138}
+.copy-state{font-size:.82rem;font-weight:700;color:#1f5138}
+.confirm textarea{width:100%;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem;line-height:1.5;color:#22352b;background:#fff;border:1px solid #cfe0d5;border-radius:8px;padding:12px;min-height:150px;resize:vertical}
+.confirm .selectable{display:block;margin-top:10px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem;color:#1f5138;background:#fff;border:1px dashed #9dc3ad;border-radius:6px;padding:8px 10px;user-select:all}
+.faq{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer;padding:20px 4px;font-family:var(--serif);font-size:1.08rem;font-weight:600;color:var(--navy);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{position:relative;width:20px;height:20px;flex:none}
+.faq summary .plus::before,.faq summary .plus::after{content:"";position:absolute;background:var(--accent);border-radius:2px;transition:transform .2s ease}
+.faq summary .plus::before{left:9px;top:2px;width:2px;height:16px}
+.faq summary .plus::after{left:2px;top:9px;width:16px;height:2px}
+.faq details[open] summary .plus::before{transform:rotate(90deg)}
+.faq details[open] summary .plus::after{transform:rotate(180deg)}
+.faq .answer{padding:0 4px 22px;color:var(--muted);font-size:.98rem;max-width:70ch}
+.faq .answer p:last-child{margin-bottom:0}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.composed-label{display:block;font-size:.8rem;font-weight:700;color:#1f5138;margin:0 0 6px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,32px)}
+.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px);box-shadow:var(--shadow-sm)}
+.contact-card h3{font-size:1.15rem;margin-bottom:.4em}
+.contact-card p{color:var(--muted);font-size:.95rem}
+.email-link{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;color:var(--navy);text-decoration:none;word-break:break-word}
+.email-link:hover{color:var(--accent)}
+.email-link svg{width:22px;height:22px;flex:none;color:var(--accent)}
+.disclaimer{background:var(--mist);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px)}
+.disclaimer h3{font-size:1.05rem;margin-bottom:.5em}
+.disclaimer p{color:var(--muted);font-size:.92rem;margin:0}
+.footer{background:var(--navy-2);color:#c9d9e3;padding-block:clamp(44px,6vw,68px) 28px;font-size:.92rem;border-top:4px solid var(--accent)}
+.footer-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.75fr) minmax(0,.9fr);gap:clamp(28px,4vw,56px);align-items:start}
+.footer-logo{display:inline-block;background:#fdfdfd;border-radius:12px;padding:10px 14px;margin-bottom:16px}
+.footer-logo img{width:150px}
+.footer-about p{max-width:46ch;margin:0;color:#b9cdd9}
+.footer-h{font-family:var(--sans);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#9fc0d2;margin:0 0 14px}
+.footer-col ul{display:grid;gap:8px}
+.footer-col li{color:#b9cdd9}
+.footer a{color:#e6eef3;text-decoration:none;font-weight:600}
+.footer a:hover{color:#fff;text-decoration:underline}
+.footer-legal{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;line-height:1.6;color:#9fb6c4}
+.footer-legal p{margin:0}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;color:#9fb6c4}
+.footer-bottom a{color:#c9d9e3;font-weight:600}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-crest{order:-1}
+  .hero-crest img{max-width:300px}
+  .nav-name{display:none}
+  .about-grid,.membership-grid,.contact-grid{grid-template-columns:1fr}
+  .committee-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-about{grid-column:1/-1}
 }
-
-a{color:var(--accent); text-decoration:none}
-a:hover{text-decoration:underline}
-
-.wrap{
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 20px;
+@media (max-width:720px){
+  .feature-grid,.timeline{grid-template-columns:1fr}
+  .trust ul{grid-template-columns:1fr}
+  .trust li{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding-left:0}
+  .trust li:first-child{border-top:0}
+  .field-row{grid-template-columns:1fr}
+  .nav-inner{gap:10px}
+  .nav-logo{height:38px}
+  .hero h1{max-width:none}
+  .hero-crest img{max-width:220px}
 }
-
-header{
-  background: linear-gradient(135deg, var(--navy), var(--navy2));
-  color:#fff;
-  padding: 42px 0 26px;
+@media (max-width:480px){
+  .committee-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .form-actions .btn{width:100%}
 }
-
-.header-grid{
-  display:grid;
-  grid-template-columns: 230px 1fr;
-  gap: 26px;
-  align-items:center;
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
-
-header img{
-  width:100%;
-  height:auto;
-  display:block;
-  border-radius: 12px;
-  background:#fff;
-}
-
-header h1{
-  margin:0 0 10px;
-  font-size: 2.15rem;
-  letter-spacing:.2px;
-}
-
-header p{
-  margin:0;
-  max-width: 70ch;
-  color: rgba(255,255,255,.92);
-}
-
-.nav{
-  position: sticky;
-  top:0;
-  z-index: 50;
-  background: rgba(255,255,255,.92);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
-}
-
-.nav-inner{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  padding: 10px 0;
-}
-
-.nav-brand{
-  display:flex;
-  align-items:center;
-  gap:10px;
-  font-weight: 800;
-  color: var(--ink);
-  letter-spacing:.2px;
-  font-size: .95rem;
-  white-space: nowrap;
-}
-
-.nav-mark{
-  width: 28px;
-  height: 28px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, var(--navy), var(--accent));
-}
-
-.nav-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap: 10px;
-  justify-content:flex-end;
-}
-
-.nav a{
-  color: var(--ink);
-  font-size:.95rem;
-  padding: 8px 10px;
-  border-radius: 10px;
-}
-
-.nav a:hover{
-  background: rgba(29,106,143,.08);
-  text-decoration:none;
-}
-
-main{
-  padding: 34px 0 50px;
-}
-
-section{
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 22px;
-  margin-bottom: 18px;
-}
-
-section h2{
-  margin: 0 0 10px;
-  color: var(--navy);
-  font-size: 1.45rem;
-  letter-spacing:.2px;
-}
-
-.muted{color: var(--muted)}
-
-.two-col{
-  display:grid;
-  grid-template-columns: 1.1fr .9fr;
-  gap: 18px;
-}
-
-ul{padding-left: 18px; margin: 10px 0 0}
-li{margin-bottom: 6px}
-
-.callout{
-  margin-top: 14px;
-  padding: 14px 14px;
-  background: #e8f1f6;
-  border-left: 5px solid var(--navy);
-  border-radius: 12px;
-  color: #123345;
-}
-
-.committee{
-  display:grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px 18px;
-  margin-top: 10px;
-}
-
-.committee div{
-  padding: 8px 0;
-  border-bottom: 1px dashed rgba(219,229,236,.9);
-}
-
-.committee div:last-child{border-bottom: 1px dashed rgba(219,229,236,.9)}
-
-.small{
-  font-size: .92rem;
-}
-
-footer{
-  padding: 22px 0 30px;
-  color: var(--muted);
-  font-size: .92rem;
-  text-align:center;
-}
-
-.footer-note{
-  max-width: 95ch;
-  margin: 10px auto 0;
-  padding: 0 20px;
-}
-
-form{
-  margin-top: 10px;
-}
-
-.form-grid{
-  display:grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-label{
-  display:block;
-  font-weight: 700;
-  font-size: .9rem;
-  margin: 0 0 6px;
-}
-
-input, textarea, select{
-  width:100%;
-  padding: 10px 12px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  font-size: 1rem;
-  color: var(--ink);
-  background:#fff;
-}
-
-textarea{min-height: 120px; resize: vertical}
-
-input:focus, textarea:focus, select:focus{
-  outline:none;
-  border-color: rgba(29,106,143,.55);
-  box-shadow: 0 0 0 4px rgba(29,106,143,.12);
-}
-
-.actions{
-  display:flex;
-  gap: 12px;
-  align-items:center;
-  flex-wrap:wrap;
-  margin-top: 12px;
-}
-
-button{
-  border:0;
-  cursor:pointer;
-  padding: 11px 16px;
-  border-radius: 12px;
-  font-weight: 800;
-  background: linear-gradient(135deg, var(--navy), var(--accent));
-  color:#fff;
-}
-
-button.secondary{
-  background: transparent;
-  color: var(--ink);
-  border: 1px solid var(--line);
-  font-weight: 700;
-}
-
-@media (max-width: 860px){
-  .header-grid{grid-template-columns: 1fr}
-  .two-col{grid-template-columns: 1fr}
-  .committee{grid-template-columns: 1fr}
-  .form-grid{grid-template-columns: 1fr}
-  header{padding: 34px 0 20px}
-}
-
-/* ---- Interaction polish (design-engineering review, Dec 2026) ---- */
-:root{
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --focus: 0 0 0 3px #fff, 0 0 0 5px var(--accent);
-}
-html{scroll-behavior:auto}
-@media (prefers-reduced-motion: no-preference){
-  html{scroll-behavior:smooth}
-}
-/* Stop the sticky nav covering section headings after a nav click */
-section{scroll-margin-top:72px}
-
-a{text-underline-offset:3px}
-
-.nav a{
-  transition: background-color 150ms ease, color 150ms ease;
-}
-.nav a:hover{background:transparent}
-@media (hover: hover) and (pointer: fine){
-  .nav a:hover{background: rgba(29,106,143,.08)}
-}
-.nav a:active{background: rgba(29,106,143,.14)}
-
-a:focus-visible, button:focus-visible{
-  outline:none;
-  box-shadow: var(--focus);
-  border-radius:10px;
-}
-
-button{
-  -webkit-tap-highlight-color: transparent;
-  transition:
-    transform 160ms var(--ease-out),
-    filter 150ms ease,
-    background-color 150ms ease,
-    border-color 150ms ease;
-}
-@media (hover: hover) and (pointer: fine){
-  button:hover{filter: brightness(1.12)}
-  button.secondary:hover{
-    filter:none;
-    background: var(--wash);
-    border-color: #c3d3de;
-  }
-}
-button:active{transform: scale(0.97)}
-
-input, textarea, select{
-  transition: border-color 150ms ease, box-shadow 150ms ease;
-}
-
-@media (max-width: 600px){
-  .nav-brand{display:none}
-  .nav-links{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; gap:4px; scrollbar-width:none}
-  .nav-links::-webkit-scrollbar{display:none}
-  .nav a{white-space:nowrap}
+@media print{
+  .nav,.skip,.hero-actions,.trust,.form-card,.confirm,.footer nav,.footer-bottom a{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .hero{background:#fff;color:#000;padding:0 0 12pt}
+  .hero::before{display:none}
+  .hero h1,.hero-lead,.eyebrow{color:#000}
+  .hero-crest img{max-width:180px}
+  .footer{background:#fff;color:#000;border:0}
+  .footer *{color:#000!important}
+  .section,.band{padding-block:18pt;background:#fff;color:#000;border:0}
+  .band h2,.band .kicker,.timeline h3,.timeline p,.band .section-head p{color:#000}
+  .timeline li{border-color:#ccc}
+  .timeline li::before{background:#000;box-shadow:none}
+  a{color:#000;text-decoration:underline}
+  .section--wash{background:#fff}
+  .member,.feature,.callout,.note,.contact-card,.disclaimer{box-shadow:none;border:1px solid #ccc}
+  .faq details{break-inside:avoid}
 }
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="wrap header-grid">
-    <div>
-      <img src="SFIA_Logo.jpg" alt="SFIA Logo">
-    </div>
-    <div>
-      <h1>Security Firearms Instructors Association (SFIA)</h1>
-      <p>Representing the interests and standards of firearms and security instructors in NSW through consultative engagement, professional development, and realistic incident-based training.</p>
-    </div>
-  </div>
-</header>
-
-<nav class="nav" aria-label="Primary navigation">
+<a class="skip" href="#main">Skip to main content</a>
+<nav class="nav" aria-label="Primary">
   <div class="wrap nav-inner">
-    <div class="nav-brand">
-      <span class="nav-mark" aria-hidden="true"></span>
-      SFIA – NSW
-    </div>
+    <a class="nav-brand" href="#top" aria-label="SFIA home">
+      <img class="nav-logo" src="SFIA_Logo.png" alt="" width="711" height="547" decoding="async">
+      <span class="nav-name">Security Firearms Instructors Association</span>
+    </a>
     <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#training">Training</a>
-      <a href="#committee">Committee</a>
-      <a href="#membership">Membership</a>
-      <a href="#contact">Contact</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#training" data-nav="training">Training</a>
+      <a href="#committee" data-nav="committee">Committee</a>
+      <a href="#membership" data-nav="membership">Membership</a>
+      <a href="#contact" data-nav="contact">Contact</a>
     </div>
   </div>
 </nav>
-
-<main class="wrap">
-  <section id="about">
-    <h2>About SFIA</h2>
-    <p class="muted">
-      The Security Firearms Instructors Association (SFIA) has for over ten years represented the interests and standards of firearms and other security instructors in NSW.
-    </p>
-    <p class="muted">
-      SFIA previously contributed through the Security Industry Consultative Committee to the development of manuals, training videos, and the compilation of written and range tests approved for firearms students in NSW. These remain in use as an industry standard.
-    </p>
-    <p class="muted">
-      SFIA has been involved in legislative and industry changes aimed at improving training standards within the security industry, including training requirements for batons and handcuffs. The association supported the extension of firearms instruction from one day to three days for students and continues to advocate for improvements across the industry.
-    </p>
-    <div class="callout">
-      <strong>Intended audience.</strong>
-      <div class="small" style="margin-top:6px;">
-        This website is intended for individuals who hold a NSW security licence and appropriate firearms licensing, including 1F and H class.
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">New South Wales &middot; Firearms &amp; security instructors</p>
+        <h1>Security Firearms Instructors Association</h1>
+        <p class="hero-lead">Representing the interests and standards of firearms and security instructors in NSW through consultative engagement, professional development, and realistic incident-based training.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#membership">Register your interest
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#contact">Contact the committee</a>
+        </div>
+      </div>
+      <div class="hero-crest">
+        <img src="SFIA_Logo.png" alt="SFIA crest: Security Firearms Instructors Association" width="711" height="547" decoding="async" fetchpriority="high">
       </div>
     </div>
-  </section>
-
-  <section id="training">
-    <div class="two-col">
-      <div>
-        <h2>Training and Industry Liaison</h2>
-        <p class="muted">
-          SFIA runs training days for members, keeps members abreast of specialist developments, and liaises with police, regulators, and legislators in the interests of safety, training quality, and industry consistency.
-        </p>
-        <ul class="muted">
-          <li>Realistic incident-based training for instructors</li>
-          <li>Professional development training days and updates</li>
-          <li>Consultative liaison with NSW Police and relevant regulators</li>
-          <li>Ongoing focus on safety, compliance, and standards</li>
+  </div>
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span><strong>Over ten years</strong>Representing NSW instructors</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19"/><circle cx="10" cy="8" r="3"/><path d="M20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4"/><path d="M15.5 5.1a3 3 0 0 1 0 5.8"/></svg>
+          <span><strong>Consultative</strong>Liaison with NSW Police and relevant regulators</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span><strong>Incident-based</strong>Realistic training for instructors</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">About the association</p>
+      <h2 id="about-title">A voice for NSW firearms and security instructors</h2>
+      <p>An independent association focused on training standards, industry consistency and the interests of licensed instructors.</p>
+    </div>
+    <div class="about-grid">
+      <div class="prose">
+        <p>The Security Firearms Instructors Association (SFIA) has for over ten years represented the interests and standards of firearms and other security instructors in NSW.</p>
+        <p>SFIA previously contributed through the Security Industry Consultative Committee to the development of manuals, training videos, and the compilation of written and range tests approved for firearms students in NSW. These remain in use as an industry standard.</p>
+        <p>SFIA has been involved in legislative and industry changes aimed at improving training standards within the security industry, including training requirements for batons and handcuffs. The association supported the extension of firearms instruction from one day to three days for students and continues to advocate for improvements across the industry.</p>
+      </div>
+      <aside class="callout" aria-labelledby="audience-title">
+        <span class="tag">Who this site is for</span>
+        <h3 id="audience-title">Licensed NSW instructors</h3>
+        <p>This website is intended for individuals who hold a NSW security licence and appropriate firearms licensing, including 1F and H class.</p>
+        <dl class="fact-list">
+          <div><dt>Representing</dt><dd>Firearms &amp; security instructors</dd></div>
+          <div><dt>Based in</dt><dd>NSW, Australia</dd></div>
+          <div><dt>Enquiries</dt><dd><a href="mailto:info@sfia.org.au">info@sfia.org.au</a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="section section--wash" id="training" aria-labelledby="training-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Training</p>
+      <h2 id="training-title">Practical training and professional development</h2>
+      <p>SFIA runs training days for members, keeps members abreast of specialist developments, and liaises with police, regulators, and legislators in the interests of safety, training quality, and industry consistency.</p>
+    </div>
+    <ul class="feature-grid">
+      <li class="feature">
+        <span class="num" aria-hidden="true">01</span>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
+        <h3>Realistic incident-based training</h3>
+        <p>Realistic incident-based training for instructors.</p>
+      </li>
+      <li class="feature">
+        <span class="num" aria-hidden="true">02</span>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14h3M8 17h6"/></svg></span>
+        <h3>Professional development</h3>
+        <p>Training days and updates that keep members abreast of specialist developments.</p>
+      </li>
+      <li class="feature">
+        <span class="num" aria-hidden="true">03</span>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg></span>
+        <h3>Consultative liaison</h3>
+        <p>With NSW Police, regulators and legislators in the interests of safety and consistency.</p>
+      </li>
+      <li class="feature">
+        <span class="num" aria-hidden="true">04</span>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>Safety and compliance</h3>
+        <p>An ongoing focus on safety, compliance and industry standards.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="band" id="contribution" aria-labelledby="contribution-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Contribution</p>
+      <h2 id="contribution-title">What SFIA has contributed</h2>
+      <p>A record of work through the Security Industry Consultative Committee and on industry change.</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <p class="step">Contribution 01</p>
+        <h3>Manuals, videos and tests</h3>
+        <p>SFIA contributed to the development of manuals, training videos, and the compilation of written and range tests approved for firearms students in NSW. These remain in use as an industry standard.</p>
+      </li>
+      <li>
+        <p class="step">Contribution 02</p>
+        <h3>Batons and handcuffs</h3>
+        <p>SFIA has been involved in legislative and industry changes aimed at improving training standards, including training requirements for batons and handcuffs.</p>
+      </li>
+      <li>
+        <p class="step">Contribution 03</p>
+        <h3>Three-day firearms instruction</h3>
+        <p>The association supported the extension of firearms instruction from one day to three days for students, and continues to advocate for improvements across the industry.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="section" id="committee" aria-labelledby="committee-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Committee</p>
+      <h2 id="committee-title">The association&rsquo;s committee</h2>
+      <p>SFIA&rsquo;s committee members and their roles.</p>
+    </div>
+    <ul class="committee-grid">
+      <li class="member"><span class="role">President</span><span class="name">Phil Bos</span><span class="idx" aria-hidden="true">01</span></li>
+      <li class="member"><span class="role">Vice President 1</span><span class="name">Adam Ickowicz</span><span class="idx" aria-hidden="true">02</span></li>
+      <li class="member"><span class="role">Vice President 2</span><span class="name">Darren Upson</span><span class="idx" aria-hidden="true">03</span></li>
+      <li class="member"><span class="role">Secretary</span><span class="name">Scott Brown</span><span class="idx" aria-hidden="true">04</span></li>
+      <li class="member"><span class="role">Treasurer</span><span class="name">Rodney Plaut</span><span class="idx" aria-hidden="true">05</span></li>
+      <li class="member"><span class="role">Range Captain 1</span><span class="name">Sonya Pritchard</span><span class="idx" aria-hidden="true">06</span></li>
+      <li class="member"><span class="role">Range Captain 2</span><span class="name">Florette Cohen</span><span class="idx" aria-hidden="true">07</span></li>
+    </ul>
+    <p class="committee-note">Enquiries can be directed to the committee at <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>.</p>
+  </div>
+</section>
+<section class="section section--wash" id="membership" aria-labelledby="membership-title">
+  <div class="wrap">
+    <div class="membership-grid">
+      <div class="membership-copy">
+        <span class="status-pill"><span class="dot" aria-hidden="true"></span>Applications opening soon</span>
+        <p class="kicker">Membership</p>
+        <h2 id="membership-title">Membership and registration of interest</h2>
+        <p>Membership is intended for appropriately licensed NSW security firearms instructors. Applications will open in the coming months. Enquiries are welcome in the interim.</p>
+        <!-- TODO (committee): insert the membership fee here when confirmed. -->
+        <!-- TODO (committee): insert the application opening date here when confirmed. -->
+        <div class="note">
+          <p><strong>Eligibility.</strong> Membership is intended for appropriately licensed NSW security firearms instructors.</p>
+          <p><strong>Not a licensing authority.</strong> SFIA is not a licensing authority and does not issue firearms or security licences. Members are responsible for compliance with all applicable legislation and licence conditions.</p>
+        </div>
+      </div>
+      <div class="form-card">
+        <h3>Register your interest</h3>
+        <p class="form-intro">This form prepares an email to the committee. Nothing is sent automatically.</p>
+        <!-- TODO (committee): wire this form to a real backend endpoint when one is available. The current implementation composes a mailto draft only. -->
+        <form id="interest-form" action="mailto:info@sfia.org.au" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="name">Name <span class="opt">(required)</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+            <span class="err" id="name-err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="opt">(required)</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-err">
+            <span class="err" id="email-err">Please enter a valid email address.</span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone <span class="opt">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="organisation">Organisation <span class="opt">(optional)</span></label>
+              <input type="text" id="organisation" name="organisation" autocomplete="organization">
+            </div>
+          </div>
+          <div class="field">
+            <label for="licence">Licence class <span class="opt">(required)</span></label>
+            <select id="licence" name="licence" required aria-describedby="licence-err">
+              <option value="" disabled selected>Select your licence class</option>
+              <option value="1F">1F</option>
+              <option value="H">H</option>
+              <option value="Both">Both</option>
+              <option value="Other or prefer not to say">Other or prefer not to say</option>
+            </select>
+            <span class="err" id="licence-err">Please select a licence class.</span>
+          </div>
+          <div class="field">
+            <label for="message">Message <span class="opt">(optional)</span></label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-solid">Compose email to SFIA</button>
+            <p class="form-hint">Opens a draft in your email app. Nothing is sent automatically.</p>
+          </div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+        <div class="confirm" id="confirm" hidden aria-labelledby="confirm-title">
+          <h4 id="confirm-title">Your email draft is ready</h4>
+          <p>An email draft should have opened in your mail app. If it did not, copy the message below and send it to <span class="addr"><a href="mailto:info@sfia.org.au">info@sfia.org.au</a></span>.</p>
+          <div class="copy-row">
+            <button type="button" class="btn btn-copy" id="copy-btn">Copy message</button>
+            <span class="copy-state" id="copy-state" role="status" aria-live="polite"></span>
+          </div>
+          <label class="composed-label" for="composed">Message to send</label>
+          <textarea id="composed" readonly></textarea>
+          <span class="selectable" id="address-text">info@sfia.org.au</span>
+        </div>
+        <noscript>
+          <p class="form-hint" style="margin-top:14px">JavaScript is turned off. Submitting this form will open your email app with the details you entered. You can also email <a href="mailto:info@sfia.org.au">info@sfia.org.au</a> directly.</p>
+        </noscript>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">FAQ</p>
+      <h2 id="faq-title">Common questions</h2>
+      <p>Short answers drawn from the information on this page.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Who can join SFIA?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Membership is intended for appropriately licensed NSW security firearms instructors. This website is intended for individuals who hold a NSW security licence and appropriate firearms licensing, including 1F and H class.</p></div>
+      </details>
+      <details>
+        <summary>Is membership open now?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>No. Applications will open in the coming months. You can register your interest now, and enquiries are welcome in the interim.</p></div>
+      </details>
+      <details>
+        <summary>Does SFIA issue firearms or security licences?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>No. SFIA is not a licensing authority and does not issue firearms or security licences. Members are responsible for compliance with all applicable legislation and licence conditions.</p></div>
+      </details>
+      <details>
+        <summary>What does SFIA do about training standards?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>SFIA runs training days for members, keeps members abreast of specialist developments, and liaises with police, regulators and legislators. It has also contributed to manuals, training videos, written and range tests, and changes to training requirements.</p></div>
+      </details>
+      <details>
+        <summary>How do I contact the committee?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Email <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>, or use the register your interest form above to prepare a message.</p></div>
+      </details>
+      <details>
+        <summary>What happens after I register my interest?<span class="plus" aria-hidden="true"></span></summary>
+        <div class="answer"><p>Your email app opens a draft addressed to info@sfia.org.au. Send it to reach the committee.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section section--wash" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Contact the committee</h2>
+      <p>Enquiries are welcome in the interim. Email the committee at the address below.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p>For membership enquiries, training questions or general correspondence:</p>
+        <a class="email-link" href="mailto:info@sfia.org.au">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          info@sfia.org.au
+        </a>
+        <p style="margin-top:16px">You can also use the <a href="#membership">register your interest form</a> to prepare a message.</p>
+        <!-- TODO (committee): insert a phone number here if one is to be published. -->
+        <!-- TODO (committee): insert a postal address here if one is to be published. -->
+      </div>
+      <div class="disclaimer">
+        <h3>Disclaimer</h3>
+        <p>SFIA is an independent association and is not NSW Police, the NSW Firearms Registry, or a licensing authority. Any reference to liaison or consultation does not imply endorsement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="footer-logo" href="#top" aria-label="Back to top"><img src="SFIA_Logo.jpg" alt="SFIA crest" width="866" height="650" loading="lazy" decoding="async"></a>
+        <p>Representing the interests and standards of firearms and security instructors in NSW for over ten years.</p>
+      </div>
+      <nav class="footer-col" aria-label="Footer">
+        <h2 class="footer-h">Explore</h2>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#contribution">Contribution</a></li>
+          <li><a href="#committee">Committee</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2 class="footer-h">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@sfia.org.au">info@sfia.org.au</a></li>
+          <li><a href="#membership">Register your interest</a></li>
+          <li>NSW, Australia</li>
         </ul>
       </div>
-      <div>
-        <h2>Enquiries</h2>
-        <p class="muted">
-          For general enquiries, email <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>.
-        </p>
-        <p class="small muted">
-          Disclaimer: SFIA is an independent association and is not NSW Police, the NSW Firearms Registry, or a licensing authority. Any reference to liaison or consultation does not imply endorsement.
-        </p>
-      </div>
     </div>
-  </section>
-
-  <section id="committee">
-    <h2>Committee</h2>
-    <div class="committee">
-      <div><strong>President</strong> – Phil Bos</div>
-      <div><strong>Vice President 1</strong> – Adam Ickowicz</div>
-      <div><strong>Vice President 2</strong> – Darren Upson</div>
-      <div><strong>Secretary</strong> – Scott Brown</div>
-      <div><strong>Treasurer</strong> – Rodney Plaut</div>
-      <div><strong>Range Captain 1</strong> – Sonya Pritchard</div>
-      <div><strong>Range Captain 2</strong> – Florette Cohen</div>
+    <div class="footer-legal">
+      <p>This website is informational in nature. SFIA does not provide legal advice. Users should ensure compliance with relevant legislation and licence conditions.</p>
     </div>
-  </section>
-
-  <section id="membership">
-    <h2>Membership</h2>
-    <p class="muted">
-      Membership is intended for appropriately licensed NSW security firearms instructors. Applications will open in the coming months. Enquiries are welcome in the interim.
-    </p>
-    <p class="small muted">
-      SFIA is not a licensing authority and does not issue firearms or security licences. Members are responsible for compliance with all applicable legislation and licence conditions.
-    </p>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p class="muted">
-      Email: <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>
-    </p>
-
-    <form id="contactForm" autocomplete="on">
-      <div class="form-grid">
-        <div>
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" placeholder="Your name" required>
-        </div>
-        <div>
-          <label for="org">Organisation</label>
-          <input id="org" name="org" type="text" placeholder="Organisation (optional)">
-        </div>
-        <div>
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="name@example.com" required>
-        </div>
-        <div>
-          <label for="phone">Phone</label>
-          <input id="phone" name="phone" type="tel" placeholder="Optional">
-        </div>
-      </div>
-
-      <div style="margin-top:12px;">
-        <label for="eligibility">Eligibility (self-declaration)</label>
-        <select id="eligibility" name="eligibility" required>
-          <option value="" selected disabled>Select…</option>
-          <option value="I confirm I hold a NSW security licence and appropriate firearms licensing (including 1F and H class).">
-            I confirm I hold a NSW security licence and appropriate firearms licensing (including 1F and H class).
-          </option>
-          <option value="I am enquiring generally (I understand membership is intended for appropriately licensed persons).">
-            I am enquiring generally (I understand membership is intended for appropriately licensed persons).
-          </option>
-        </select>
-      </div>
-
-      <div style="margin-top:12px;">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Briefly outline your enquiry…" required></textarea>
-      </div>
-
-      <div class="actions">
-        <button type="submit">Send enquiry</button>
-        <button type="button" class="secondary" id="clearBtn">Clear</button>
-        <span class="small muted">Submitting opens your email client with a pre-filled message.</span>
-      </div>
-    </form>
-  </section>
-</main>
-
-<footer>
-  © 2026 Security Firearms Instructors Association (SFIA) | NSW Australia
-  <div class="footer-note">
-    This website is informational in nature. SFIA does not provide legal advice. Users should ensure compliance with relevant legislation and licence conditions.
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Security Firearms Instructors Association (SFIA)</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
   </div>
 </footer>
-
 <script>
-(function(){
-  const form = document.getElementById('contactForm');
-  const clearBtn = document.getElementById('clearBtn');
-  function enc(s){ return encodeURIComponent(s || ''); }
+(function () {
+  "use strict";
 
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const org = document.getElementById('org').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const eligibility = document.getElementById('eligibility').value;
-    const msg = document.getElementById('message').value.trim();
+  var yearEl = document.getElementById("year");
+  if (yearEl) { yearEl.textContent = String(new Date().getFullYear()); }
 
-    const subject = `SFIA website enquiry – ${name}`;
-    const bodyLines = [
-      `Name: ${name}`,
-      `Organisation: ${org || 'N/A'}`,
-      `Email: ${email}`,
-      `Phone: ${phone || 'N/A'}`,
-      `Eligibility: ${eligibility}`,
-      ``,
-      `Message:`,
-      msg
-    ];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-links a[data-nav]"));
+  var sections = navLinks.map(function (link) {
+    return document.getElementById(link.getAttribute("data-nav"));
+  }).filter(Boolean);
 
-    window.location.href = `mailto:info@sfia.org.au?subject=${enc(subject)}&body=${enc(bodyLines.join('\n'))}`;
+  function setActive(id) {
+    navLinks.forEach(function (link) {
+      var on = link.getAttribute("data-nav") === id;
+      if (on) {
+        link.setAttribute("aria-current", "true");
+        var rail = link.parentNode;
+        if (rail && rail.scrollWidth > rail.clientWidth + 2) {
+          var target = link.offsetLeft - (rail.clientWidth - link.offsetWidth) / 2;
+          rail.scrollLeft = Math.max(0, target);
+        }
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+      setActive(link.getAttribute("data-nav"));
+    });
   });
 
-  clearBtn.addEventListener('click', function(){
-    form.reset();
-  });
+  if ("IntersectionObserver" in window && sections.length) {
+    var visible = {};
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        visible[entry.target.id] = entry.isIntersecting ? entry.intersectionRatio : 0;
+      });
+      var bestId = null;
+      var best = 0;
+      Object.keys(visible).forEach(function (id) {
+        if (visible[id] > best) { best = visible[id]; bestId = id; }
+      });
+      if (bestId) { setActive(bestId); }
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: [0, 0.25, 0.5, 1] });
+    sections.forEach(function (section) { observer.observe(section); });
+  } else {
+    var onScroll = function () {
+      var y = window.scrollY + 120;
+      var current = sections[0];
+      sections.forEach(function (section) {
+        if (section.offsetTop <= y) { current = section; }
+      });
+      if (current) { setActive(current.id); }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  var form = document.getElementById("interest-form");
+  if (form) {
+    var nameInput = document.getElementById("name");
+    var emailInput = document.getElementById("email");
+    var licenceInput = document.getElementById("licence");
+    var phoneInput = document.getElementById("phone");
+    var orgInput = document.getElementById("organisation");
+    var messageInput = document.getElementById("message");
+    var statusEl = document.getElementById("form-status");
+    var confirmEl = document.getElementById("confirm");
+    var composedEl = document.getElementById("composed");
+    var copyBtn = document.getElementById("copy-btn");
+    var copyState = document.getElementById("copy-state");
+    var lastMessage = "";
+
+    function showError(input, errId, show) {
+      var err = document.getElementById(errId);
+      if (show) {
+        input.setAttribute("aria-invalid", "true");
+        if (err) { err.classList.add("show"); }
+      } else {
+        input.removeAttribute("aria-invalid");
+        if (err) { err.classList.remove("show"); }
+      }
+    }
+
+    function validEmail(value) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    }
+
+    function validate() {
+      var ok = true;
+      var firstBad = null;
+      if (!nameInput.value.trim()) {
+        showError(nameInput, "name-err", true);
+        ok = false;
+        firstBad = firstBad || nameInput;
+      } else {
+        showError(nameInput, "name-err", false);
+      }
+      if (!validEmail(emailInput.value.trim())) {
+        showError(emailInput, "email-err", true);
+        ok = false;
+        firstBad = firstBad || emailInput;
+      } else {
+        showError(emailInput, "email-err", false);
+      }
+      if (!licenceInput.value) {
+        showError(licenceInput, "licence-err", true);
+        ok = false;
+        firstBad = firstBad || licenceInput;
+      } else {
+        showError(licenceInput, "licence-err", false);
+      }
+      if (!ok && firstBad) { firstBad.focus(); }
+      return ok;
+    }
+
+    function compose() {
+      var lines = [];
+      lines.push("Name: " + nameInput.value.trim());
+      lines.push("Email: " + emailInput.value.trim());
+      if (phoneInput.value.trim()) { lines.push("Phone: " + phoneInput.value.trim()); }
+      if (orgInput.value.trim()) { lines.push("Organisation: " + orgInput.value.trim()); }
+      lines.push("Licence class: " + licenceInput.value);
+      if (messageInput.value.trim()) {
+        lines.push("");
+        lines.push("Message:");
+        lines.push(messageInput.value.trim());
+      }
+      lines.push("");
+      lines.push("Submitted via the SFIA website (https://sfia.pages.dev/#membership).");
+      return lines.join("\n");
+    }
+
+    [nameInput, emailInput, licenceInput].forEach(function (input) {
+      var clear = function () {
+        if (input.getAttribute("aria-invalid") === "true") {
+          showError(input, input.id + "-err", false);
+        }
+      };
+      input.addEventListener("input", clear);
+      input.addEventListener("change", clear);
+    });
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!validate()) {
+        statusEl.textContent = "Please correct the highlighted fields.";
+        statusEl.classList.add("error");
+        return;
+      }
+      statusEl.classList.remove("error");
+      statusEl.textContent = "Preparing your email draft…";
+      lastMessage = compose();
+      composedEl.value = lastMessage;
+      confirmEl.hidden = false;
+      copyState.textContent = "";
+      copyBtn.textContent = "Copy message";
+      var subject = "SFIA membership interest: " + nameInput.value.trim();
+      var href = "mailto:info@sfia.org.au?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lastMessage);
+      statusEl.textContent = "Email draft prepared. Check your mail app.";
+      window.location.href = href;
+      confirmEl.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function markCopied(ok) {
+      if (ok) {
+        copyBtn.textContent = "Copied";
+        copyState.textContent = "Message copied to clipboard.";
+        window.setTimeout(function () {
+          copyBtn.textContent = "Copy message";
+          copyState.textContent = "";
+        }, 2200);
+      } else {
+        copyState.textContent = "Copy unavailable. Select the message text and copy it manually.";
+        composedEl.focus();
+        composedEl.select();
+      }
+    }
+
+    copyBtn.addEventListener("click", function () {
+      var text = lastMessage || composedEl.value;
+      if (!text) { return; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          markCopied(true);
+        }, function () {
+          markCopied(fallbackCopy(text));
+        });
+      } else {
+        markCopied(fallbackCopy(text));
+      }
+    });
+  }
 })();
 </script>
-
 </body>
 </html>
