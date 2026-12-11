@@ -27,6 +27,15 @@
   "url": "https://sfia.pages.dev/",
   "logo": "https://sfia.pages.dev/SFIA_Logo.jpg",
   "email": "info@sfia.org.au",
+  "telephone": "+61 419 802 208",
+  "address": {
+    "@type": "PostalAddress",
+    "postOfficeBoxNumber": "PO Box 39",
+    "addressLocality": "Belmont",
+    "addressRegion": "NSW",
+    "postalCode": "2280",
+    "addressCountry": "AU"
+  },
   "areaServed": "NSW, Australia",
   "description": "An independent association representing the interests and standards of firearms and security instructors in NSW for over ten years."
 }
@@ -216,6 +225,12 @@ main{display:block}
 .email-link{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;color:var(--navy);text-decoration:none;word-break:break-word}
 .email-link:hover{color:var(--accent)}
 .email-link svg{width:22px;height:22px;flex:none;color:var(--accent)}
+.contact-list{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:12px}
+.contact-list div{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start}
+.contact-list dt{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:700;color:var(--muted)}
+.contact-list dt svg{width:18px;height:18px;color:var(--accent);flex:none}
+.contact-list dd{margin:0;color:var(--navy);font-weight:600}
+.footer-links{display:inline-flex;gap:18px}
 .disclaimer{background:var(--mist);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,3vw,30px)}
 .disclaimer h3{font-size:1.05rem;margin-bottom:.5em}
 .disclaimer p{color:var(--muted);font-size:.92rem;margin:0}
@@ -265,7 +280,7 @@ main{display:block}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
 @media print{
-  .nav,.skip,.hero-actions,.trust,.form-card,.confirm,.footer nav,.footer-bottom a{display:none!important}
+  .nav,.skip,.hero-actions,.trust,.form-card,.confirm,.footer nav,.footer-links{display:none!important}
   body{background:#fff;color:#000;font-size:11pt}
   .hero{background:#fff;color:#000;padding:0 0 12pt}
   .hero::before{display:none}
@@ -503,7 +518,7 @@ main{display:block}
           </div>
           <div class="form-actions">
             <button type="submit" class="btn btn-solid">Compose email to SFIA</button>
-            <p class="form-hint">Opens a draft in your email app. Nothing is sent automatically.</p>
+            <p class="form-hint">Opens a draft in your email app. Nothing is sent automatically. See our <a href="privacy.html">privacy policy</a> for how we handle your details.</p>
           </div>
           <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         </form>
@@ -551,7 +566,7 @@ main{display:block}
       </details>
       <details>
         <summary>How do I contact the committee?<span class="plus" aria-hidden="true"></span></summary>
-        <div class="answer"><p>Email <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>, or use the register your interest form above to prepare a message.</p></div>
+        <div class="answer"><p>Email <a href="mailto:info@sfia.org.au">info@sfia.org.au</a>, phone <a href="tel:+61419802208">0419 802 208</a>, write to PO Box 39, Belmont NSW 2280, or use the register your interest form above to prepare a message.</p></div>
       </details>
       <details>
         <summary>What happens after I register my interest?<span class="plus" aria-hidden="true"></span></summary>
@@ -565,19 +580,27 @@ main{display:block}
     <div class="section-head">
       <p class="kicker">Contact</p>
       <h2 id="contact-title">Contact the committee</h2>
-      <p>Enquiries are welcome in the interim. Email the committee at the address below.</p>
+      <p>Enquiries are welcome in the interim. Email, phone or write to the committee using the details below.</p>
     </div>
     <div class="contact-grid">
       <div class="contact-card">
-        <h3>Email</h3>
+        <h3>Get in touch</h3>
         <p>For membership enquiries, training questions or general correspondence:</p>
         <a class="email-link" href="mailto:info@sfia.org.au">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
           info@sfia.org.au
         </a>
+        <dl class="contact-list">
+          <div>
+            <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Phone</dt>
+            <dd><a href="tel:+61419802208">0419 802 208</a></dd>
+          </div>
+          <div>
+            <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M4 7l3-3h10l3 3"/><path d="M9 12h6"/></svg>Post</dt>
+            <dd>PO Box 39<br>Belmont NSW 2280</dd>
+          </div>
+        </dl>
         <p style="margin-top:16px">You can also use the <a href="#membership">register your interest form</a> to prepare a message.</p>
-        <!-- TODO (committee): insert a phone number here if one is to be published. -->
-        <!-- TODO (committee): insert a postal address here if one is to be published. -->
       </div>
       <div class="disclaimer">
         <h3>Disclaimer</h3>
@@ -603,14 +626,15 @@ main{display:block}
           <li><a href="#committee">Committee</a></li>
           <li><a href="#membership">Membership</a></li>
           <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
         </ul>
       </nav>
       <div class="footer-col">
         <h2 class="footer-h">Contact</h2>
         <ul>
           <li><a href="mailto:info@sfia.org.au">info@sfia.org.au</a></li>
-          <li><a href="#membership">Register your interest</a></li>
-          <li>NSW, Australia</li>
+          <li><a href="tel:+61419802208">0419 802 208</a></li>
+          <li>PO Box 39, Belmont NSW 2280</li>
         </ul>
       </div>
     </div>
@@ -619,7 +643,7 @@ main{display:block}
     </div>
     <div class="footer-bottom">
       <span>&copy; <span id="year">2026</span> Security Firearms Instructors Association (SFIA)</span>
-      <a href="#top">Back to top &uarr;</a>
+      <span class="footer-links"><a href="privacy.html">Privacy policy</a> <a href="#top">Back to top &uarr;</a></span>
     </div>
   </div>
 </footer>
